@@ -1,0 +1,13 @@
+{
+  "name": "km-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple shared knowledge base",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

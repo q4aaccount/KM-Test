@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shared knowledge</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Shared knowledge</h1>
+      <p>Read, add, and update information shared with your agents.</p>
+    </header>
+    <section aria-labelledby="editor-heading">
+      <h2 id="editor-heading">Add knowledge</h2>
+      <form id="editor">
+        <label for="token">Write token</label>
+        <input id="token" type="password" autocomplete="off" required>
+        <label for="title">Title</label>
+        <input id="title" maxlength="200" required>
+        <label for="content">Content</label>
+        <textarea id="content" rows="8" maxlength="100000" required></textarea>
+        <div class="actions">
+          <button type="submit">Save knowledge</button>
+          <button id="cancel" type="button" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+    <section aria-labelledby="list-heading">
+      <h2 id="list-heading">Knowledge library</h2>
+      <label for="search">Search knowledge</label>
+      <input id="search" type="search" placeholder="Search titles and content">
+      <div id="entries"></div>
+    </section>
+  </main>
+</body>
+</html>
