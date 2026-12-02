@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How to share Revit workshared-model changes using Synchronize with Central.">
+    <title>How do I share changes in a workshared Revit model?</title>
+    <link rel="canonical" href="https://q4aaccount.github.io/KM-Test/synchronize-workshared-model.html">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav aria-label="Knowledge base"><a href="https://q4aaccount.github.io/KM-Test/">All questions and solutions</a></nav>
+    <main>
+      <article>
+        <h1>Sample: How do I share changes in a workshared Revit model?</h1>
+        <h2>Problem</h2>
+        <p>You need to make your changes available to teammates working on the same workshared model.</p>
+        <h2>Symptoms</h2>
+        <p>Teammates do not see your changes even though you saved your local file, or you need to receive their latest changes.</p>
+        <h2>Cause</h2>
+        <p>Saving a local file alone does not publish changes to the central model. Other users must also receive the latest central-model changes.</p>
+        <h2>Solution</h2>
+        <p>Use Synchronize with Central to send your changes and receive others' changes. Use Reload Latest when you only need to receive changes without publishing your own.</p>
+        <h2>Steps</h2>
+        <ol>
+          <li>Confirm that you are working in the intended workshared model and follow your team's worksharing procedure.</li>
+          <li>Select Collaborate &gt; Synchronize with Central.</li>
+          <li>Review the synchronization options and add a comment if useful.</li>
+          <li>Choose the appropriate relinquish options for borrowed elements or owned worksets, then synchronize.</li>
+          <li>Wait for completion. If Revit reports an error, resolve it before treating the changes as shared.</li>
+          <li>Ask teammates to use Reload Latest or synchronize to receive the published changes.</li>
+        </ol>
+        <h2>Limitations</h2>
+        <p>These commands apply to workshared models, not standalone projects. Synchronization requires access to the central model and may be affected by connectivity or ownership conflicts. For cloud worksharing, publishing a model for viewing in Autodesk Docs is a separate operation from synchronization. Options can vary by Revit version and hosting setup.</p>
+      </article>
+    </main>
+  </body>
+</html>

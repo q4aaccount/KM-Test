@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How to load and place an RFA family in Revit, including host and system-family limitations.">
+    <title>How do I load a family into Revit?</title>
+    <link rel="canonical" href="https://q4aaccount.github.io/KM-Test/load-family.html">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav aria-label="Knowledge base"><a href="https://q4aaccount.github.io/KM-Test/">All questions and solutions</a></nav>
+    <main>
+      <article>
+        <h1>Sample: How do I load a family into Revit?</h1>
+        <h2>Problem</h2>
+        <p>You need to use a loadable family, such as a door, window, or component, in your project.</p>
+        <h2>Symptoms</h2>
+        <p>The required family type is absent from the Type Selector, or a loaded family cannot be placed where you expect.</p>
+        <h2>Cause</h2>
+        <p>The family may not be loaded, the wrong placement tool may be active, or the family may require a suitable host.</p>
+        <h2>Solution</h2>
+        <p>Load the RFA file, select the tool for its category, and place it on an appropriate host if required.</p>
+        <h2>Steps</h2>
+        <ol>
+          <li>Select Insert &gt; Load Family.</li>
+          <li>Browse to an RFA file compatible with your Revit version and open it.</li>
+          <li>Activate the appropriate placement tool, such as Component, Door, or Window.</li>
+          <li>Select the loaded family type in the Type Selector.</li>
+          <li>Place the family. For example, a wall-hosted door needs a suitable wall.</li>
+        </ol>
+        <h2>Limitations</h2>
+        <p>System families, such as walls and floors, are not loaded from RFA files. A family saved in a newer Revit version cannot be opened in an older version. Host requirements vary by family, and menu names can vary by Revit version.</p>
+      </article>
+    </main>
+  </body>
+</html>

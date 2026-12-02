@@ -1,0 +1,16 @@
+body {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  background: #fff;
+  color: #202124;
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+}
+h1 { font-size: 1.75rem; }
+h2 { font-size: 1.2rem; line-height: 1.4; }
+article { padding: 1rem 0; border-bottom: 1px solid #dadce0; }
+article:last-child { border-bottom: 0; }
+a { color: #174ea6; }
+a:focus-visible { outline: 2px solid #174ea6; outline-offset: 4px; }
+code { overflow-wrap: anywhere; }

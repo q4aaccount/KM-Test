@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Steps to troubleshoot an element that is not visible in a Revit view.">
+    <title>Why is an element not visible in my Revit view?</title>
+    <link rel="canonical" href="https://q4aaccount.github.io/KM-Test/find-missing-element.html">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav aria-label="Knowledge base"><a href="https://q4aaccount.github.io/KM-Test/">All questions and solutions</a></nav>
+    <main>
+      <article>
+        <h1>Sample: Why is an element not visible in my Revit view?</h1>
+        <h2>Problem</h2>
+        <p>An element you expect to see is missing from a particular view.</p>
+        <h2>Symptoms</h2>
+        <p>The element is visible in another view but absent in the affected view.</p>
+        <h2>Cause</h2>
+        <p>Possible causes include hiding, category or filter settings, view boundaries, phases, design options, worksets, or linked-model display settings. There is no single cause for every missing element.</p>
+        <h2>Solution</h2>
+        <p>Confirm the element exists, then check the affected view's visibility settings and boundaries systematically.</p>
+        <h2>Steps</h2>
+        <ol>
+          <li>Check another suitable view to confirm the element exists and identify its location.</li>
+          <li>Check Temporary Hide/Isolate. Reset it if it is unintentionally excluding the element.</li>
+          <li>Use Reveal Hidden Elements to look for elements hidden in the view. Unhide the relevant element or category if appropriate, then exit that mode.</li>
+          <li>Check Visibility/Graphics for category and filter settings. If a view template controls those settings, review the template.</li>
+          <li>Check the crop region and, for plan views, the view range. For a 3D view, check the section box if enabled.</li>
+          <li>Check the view's phase and phase filter, design option, workset visibility, and linked-model visibility where applicable.</li>
+          <li>Confirm the element is visible after the relevant setting is corrected.</li>
+        </ol>
+        <h2>Limitations</h2>
+        <p>Reveal Hidden Elements does not expose every cause of invisibility. Some settings apply only to particular view types or workshared models. A template change can affect other views; duplicate it first if the change should be isolated. These checks are a starting point, not an exhaustive diagnosis.</p>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How to link an RVT model in Revit and choose an appropriate positioning method.">
+    <title>How do I link another Revit model into my project?</title>
+    <link rel="canonical" href="https://q4aaccount.github.io/KM-Test/link-revit-model.html">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav aria-label="Knowledge base"><a href="https://q4aaccount.github.io/KM-Test/">All questions and solutions</a></nav>
+    <main>
+      <article>
+        <h1>Sample: How do I link another Revit model into my project?</h1>
+        <h2>Problem</h2>
+        <p>You need to reference another team's RVT model in your host project without merging its elements into your model.</p>
+        <h2>Symptoms</h2>
+        <p>The other model is not available in the host project, or an existing link appears in the wrong position.</p>
+        <h2>Cause</h2>
+        <p>The model has not been linked, or the selected positioning method does not match the project's coordinate setup.</p>
+        <h2>Solution</h2>
+        <p>Use Link Revit and choose the positioning method agreed with your project team.</p>
+        <h2>Steps</h2>
+        <ol>
+          <li>Open the host project.</li>
+          <li>Select Insert &gt; Link Revit and browse to the RVT file.</li>
+          <li>Choose the agreed positioning method. Use Auto - By Shared Coordinates only when the models have coordinated shared coordinates.</li>
+          <li>Open the link and verify its position against known levels, grids, or reference points.</li>
+          <li>Use Manage &gt; Manage Links to reload, unload, or remove the link later.</li>
+        </ol>
+        <h2>Limitations</h2>
+        <p>This sample describes linking an accessible RVT file; cloud-model linking can require a different workflow and permissions. Linking does not establish coordinated shared coordinates automatically. Coordinate changes should follow the team's procedure. Menu names and available options can vary by Revit version.</p>
+      </article>
+    </main>
+  </body>
+</html>

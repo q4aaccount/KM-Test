@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://q4aaccount.github.io/KM-Test/sitemap.xml

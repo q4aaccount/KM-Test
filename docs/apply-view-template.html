@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How to assign a Revit view template and handle properties controlled by that template.">
+    <title>How do I assign a view template in Revit?</title>
+    <link rel="canonical" href="https://q4aaccount.github.io/KM-Test/apply-view-template.html">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav aria-label="Knowledge base"><a href="https://q4aaccount.github.io/KM-Test/">All questions and solutions</a></nav>
+    <main>
+      <article>
+        <h1>Sample: How do I assign a view template in Revit?</h1>
+        <h2>Problem</h2>
+        <p>You need a view to use consistent display settings controlled by a view template.</p>
+        <h2>Symptoms</h2>
+        <p>Views display differently, or some view properties cannot be edited directly after a template is assigned.</p>
+        <h2>Cause</h2>
+        <p>A view may have no template or a different template. An assigned template controls the properties included in it.</p>
+        <h2>Solution</h2>
+        <p>Assign a compatible view template through the view's Properties palette. Edit template-controlled settings in the template.</p>
+        <h2>Steps</h2>
+        <ol>
+          <li>Open the target view and display its properties in the Properties palette.</li>
+          <li>Select the View Template property.</li>
+          <li>Choose a compatible template and confirm.</li>
+          <li>Review the view's appearance. If a controlled setting needs to change, edit the template rather than the view.</li>
+          <li>If only some views should change, duplicate the template, edit the duplicate, and assign it to those views.</li>
+        </ol>
+        <h2>Limitations</h2>
+        <p>Editing a template affects all views assigned to it. Only properties included in the template are controlled by it. Assigning a template is different from applying its settings once: a one-time application does not maintain the same ongoing control. Available templates depend on view type and Revit version.</p>
+      </article>
+    </main>
+  </body>
+</html>
